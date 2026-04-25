@@ -1,0 +1,70 @@
+
+
+
+<div class="card border-left-primary shadow h-100 overflow-auto py-2">
+      <div class="card-body">
+        <div class="row no-gutters align-items-center">
+          <div class="col mr-2">
+            <div
+              class="text-xs font-weight-bold text-primary text-uppercase text-center mb-1 align-middle d-flex justify-content-evenly"
+            >
+             
+              <h3>{{total_orders}}</h3>
+              <a href="{% url 'login' %}" class="btn btn-outline-primary">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-plus-lg"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2Z"
+                  />
+                </svg>
+                New</a
+              >
+            </div>
+            <table class="table overflow-auto h-100">
+              <thead class="text-primary">
+                <tr>
+                  <th scope="col">id</th>
+                  <th scope="col">Name</th>
+                  <th scope="col">Type</th>
+                  <th scope="col">Planting date</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Stage</th>
+                  <th></th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for field in fields %}
+
+                <tr>
+                  <td>{{field.id}}</td>
+                  <td>{{field.name}}</td>
+                  <td>{{field.type}}</td>
+                  <td>{{field.date}}</td>
+                  <td>{{field.status}}</td>
+                  <td>{{field.stage}}</td>
+                  <td>
+<button type="button" class="btn btn-outline-primary">View</button>
+                  </td>
+                   <td>
+                    <button type="button" class="btn btn-outline-primary">Update</button>
+                  </td>
+                </tr>
+
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+          <div class="col-auto">
+            <i class="fas fa-dollar-sign fa-2x text-gray-300"></i>
+          </div>
+        </div>
+      </div>
+    </div>
