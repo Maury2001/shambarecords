@@ -80,7 +80,7 @@ Authentication: Django built-in auth system
 
 ⚙️ Setup Instructions
 1. Clone the repository
-git clone https://github.com/your-username/smartseason.git
+git clone https://github.com/Maury2001/shambarecords.git
 cd smartseason
 2. Create a virtual environment
 python3 -m venv venv
